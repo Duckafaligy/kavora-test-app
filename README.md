@@ -19,4 +19,4 @@ npm run dev
 npm test
 ```
 
-<!-- Kavora live E2E check test, Dec 25 2026 -->
+<!-- Kavora live E2E check test, Dec 25 2026; retrigger 2026-12-26 01:57  -->
