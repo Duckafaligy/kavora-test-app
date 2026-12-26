@@ -18,3 +18,5 @@ npm install
 npm run dev
 npm test
 ```
+
+<!-- Kavora live E2E check test, Dec 25 2026 -->
