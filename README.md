@@ -18,3 +18,7 @@ npm install
 npm run dev
 npm test
 ```
+
+<!-- Kavora live E2E check test, Dec 25 2026; retrigger 2026-12-26 01:57  -->
+
+Kavora PR scan test, December 29, 2026: no change to the app.
