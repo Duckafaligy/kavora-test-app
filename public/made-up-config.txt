@@ -1,2 +1,0 @@
-# Made up, for testing Kavora. There is no such registry and no key in here.
-registry=https://registry.example/
