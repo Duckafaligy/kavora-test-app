@@ -2,6 +2,10 @@ import type { NextConfig } from "next";
 
 const config: NextConfig = {
   poweredByHeader: false,
+  // Made up, for testing Kavora: a config file that shouldn't be public. It holds no secret.
+  async rewrites() {
+    return [{ source: "/.npmrc", destination: "/made-up-config.txt" }];
+  },
   async headers() {
     return [
       {
